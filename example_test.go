@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/coder/quartz"
+	"github.com/openagent-md/quartz"
 )
 
 type exampleTickCounter struct {

@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/coder/quartz"
+	"github.com/openagent-md/quartz"
 )
 
 func TestTimer_NegativeDuration(t *testing.T) {
